@@ -10,6 +10,7 @@
 4. Investigación/auditorías se conservan en [research](research/SOURCE_IMPORT_MANIFEST.md); [parche local pendiente](research/local-preservation/README.md) no se aplica automáticamente.
 
 5. Para ver estado actual, riesgos y bloqueos por repositorio, consultar [pendientes a 27-11-2026](docs/REMAINING_WORK_2026-11-27.md), [revisión de seguridad](docs/SECURITY_CONTROLS_REVIEW_2026-11-27.md) e [historial de atribución](docs/AUTHOR_HISTORY_REATTRIBUTION_2026-11-27.md). Las propuestas móviles y planes anteriores se conservan como historia, no como alcance vigente.
+6. Para aprender el flujo completo, el uso de NVD y los controles del código, consulta la [guía de estudio del proyecto](docs/GUIA_ESTUDIO_PROYECTO.md).
 
 Los apartados anteriores al registro del 2026-11-08 se conservan como antecedentes, con sus fechas y estados. No interpretar planes históricos como capacidades implementadas o aprobaciones conjuntas.
 
